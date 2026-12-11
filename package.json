@@ -1,0 +1,1 @@
+{"name":"deadzone-server","version":"1.0.0","description":"DEAD ZONE authoritative co-op server (zero dependencies, built-in WebSocket)","main":"server.js","scripts":{"start":"node server.js","test":"node test.js"},"engines":{"node":">=18"}}
